@@ -94,3 +94,6 @@ coverage/
 
 # AI assistant local config
 .claude/
+
+# AI assistant local config
+.claude/
