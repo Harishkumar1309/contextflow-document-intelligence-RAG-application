@@ -91,3 +91,6 @@ coverage/
 *.tmp
 *.bak
 *.swp
+
+# AI assistant local config
+.claude/
